@@ -1,0 +1,31 @@
+Selagraph design statement and reference corpus — license and attribution notice
+=================================================================================
+
+Copyright (c) 2026-2027 Selagraph maintainers.
+
+This repository, `selagraph/selagraph`, is licensed under two licenses, by
+content type:
+
+  * Design statement (`README.adoc`) and reference corpus (`rice.sel`,
+    `sample.sel`) — Creative Commons Attribution 4.0 International
+    (CC BY 4.0), SPDX-License-Identifier: CC-BY-4.0. See LICENSE.
+  * Code — MIT License, SPDX-License-Identifier: MIT. See LICENSE-MIT.
+
+Attribution
+-----------
+
+When reusing the design statement or the reference corpus, attribute the work
+to the Selagraph maintainers, cite the document and the repository, and link to
+https://github.com/selagraph/selagraph. The CC BY 4.0 license requires
+attribution, a link to the license and an indication of changes.
+
+The license matrix
+------------------
+
+`selagraph/docs` NOTICE and `selagraph/.github` NOTICE carry the full license
+matrix of the Selagraph repositories. This repository's row is:
+
+  | selagraph/selagraph | CC-BY-4.0 (content), MIT (code) | design statement and reference corpus |
+
+The `LICENSE` files of the repository are authoritative; the license is the
+owner's decision and is not changed without the owner's approval.

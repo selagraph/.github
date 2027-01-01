@@ -1,0 +1,19 @@
+# Dependabot template: pip / pyproject (requirements.txt, pyproject.toml).
+# Copy to .github/dependabot.yml in a Python repository; see
+# templates/dependabot/README.md. Add the github-actions entry from
+# github-actions.yml (or the combined dependabot.yml) alongside it.
+version: 2
+updates:
+  - package-ecosystem: "pip"
+    directory: "/"
+    schedule:
+      interval: "weekly"
+      day: "monday"
+    open-pull-requests-limit: 5
+    commit-message:
+      prefix: "chore"
+      include: "scope"
+    groups:
+      pip-minor-patch:
+        patterns: ["*"]
+        update-types: ["minor", "patch"]

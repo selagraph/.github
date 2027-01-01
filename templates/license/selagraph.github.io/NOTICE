@@ -1,0 +1,34 @@
+Selagraph website — license and attribution notice
+===================================================
+
+Copyright (c) 2026-2027 Selagraph maintainers.
+
+This repository, `selagraph/selagraph.github.io`, is licensed under two
+licenses, by content type:
+
+  * Website content — pages, documentation text and anchors, images, diagrams
+    and other site content — Creative Commons Attribution 4.0 International
+    (CC BY 4.0), SPDX-License-Identifier: CC-BY-4.0. See LICENSE.
+  * Site code — the Astro site, its components, scripts and styles — MIT
+    License, SPDX-License-Identifier: MIT. See LICENSE-MIT.
+
+Attribution
+-----------
+
+When reusing website content, attribute the work to the Selagraph maintainers
+and link to https://www.selagraph.org and
+https://github.com/selagraph/selagraph.github.io. The CC BY 4.0 license
+requires attribution, a link to the license and an indication of changes.
+
+The license matrix
+------------------
+
+`selagraph/docs` NOTICE and `selagraph/.github` NOTICE carry the full license
+matrix of the Selagraph repositories. This repository's row is:
+
+  | selagraph/selagraph.github.io | CC-BY-4.0 (content), MIT (code) | website |
+
+The package manifest of the site (`package.json`) declares `"license": "MIT"`
+for the site code. The `LICENSE` files of the repository are authoritative;
+the license is the owner's decision and is not changed without the owner's
+approval.

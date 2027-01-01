@@ -18,6 +18,29 @@ By participating you agree to follow the
 - A **conduct problem**: follow [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md).
 - Help with anything else: see [SUPPORT.md](SUPPORT.md).
 
+## Repository guides
+
+Every repository inherits this guide and the [Code of Conduct](CODE_OF_CONDUCT.md),
+[SECURITY.md](SECURITY.md) and [SUPPORT.md](SUPPORT.md) through the
+organization's community health defaults. Repositories whose setup or gates
+differ carry their own `CONTRIBUTING.md`:
+
+- [selagraph-rs](https://github.com/selagraph/selagraph-rs/blob/main/CONTRIBUTING.md)
+  — the Rust engine, C ABI, CLI, wasm builds and language server. Its guide
+  names the Rust Code of Conduct; the organization's
+  [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md) applies to every repository
+  alongside it.
+- [selagraph-ruby](https://github.com/selagraph/selagraph-ruby/blob/main/CONTRIBUTING.md)
+  — the Ruby runtime and its native extension.
+- [selagraph-models](https://github.com/selagraph/selagraph-models/blob/main/CONTRIBUTING.md)
+  — the standard model library registry.
+
+A repository's own `CONTRIBUTING.md` takes precedence for that repository but
+must not weaken the Ribose CLA, the [Code of Conduct](CODE_OF_CONDUCT.md) or
+the security-reporting channel in [SECURITY.md](SECURITY.md). The
+per-repository status and the remaining guides are tracked in
+[REPO_STANDARDS.md](REPO_STANDARDS.md).
+
 ## Ribose Contributor License Agreement
 
 Before your first pull request can be merged in any Ribose GitHub
@@ -91,12 +114,15 @@ history.
 ## Licensing
 
 Contributions are accepted under the license of the repository they target.
-The code repositories are MIT licensed (SPDX: `MIT`), Copyright (c) 2026
-Ribose Inc.; the `LICENSE` file of each repository is authoritative (some name
-the Selagraph maintainers). By contributing you confirm that you have the
-right to submit the work, that it is covered by the Ribose CLA, and that you
-agree it is provided under the repository's license. Do not change a
-repository's license or copyright notice without the owner's approval.
+The code repositories are MIT licensed (SPDX: `MIT`); the specification and
+content repositories are CC BY 4.0 (SPDX: `CC-BY-4.0`) for their content and
+MIT for their code, and `testsuite` is CC BY 4.0. The `LICENSE` file of each
+repository is authoritative (some code repositories name Ribose Inc. and some
+the Selagraph maintainers), and [NOTICE](NOTICE) records the license matrix
+of the organization. By contributing you confirm that you have the right to
+submit the work, that it is covered by the Ribose CLA, and that you agree it
+is provided under the repository's license. Do not change a repository's
+license or copyright notice without the owner's approval.
 
 ## Development conventions
 

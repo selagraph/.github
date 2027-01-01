@@ -3,15 +3,23 @@
 This is the security policy of the [selagraph](https://github.com/selagraph)
 GitHub organization. It applies to every repository in the organization. Where
 a repository carries its own `SECURITY.md` — today
-[selagraph-rs](https://github.com/selagraph/selagraph-rs/blob/main/SECURITY.md) —
-that policy applies to that repository alongside this one.
+[selagraph-rs](https://github.com/selagraph/selagraph-rs/blob/main/SECURITY.md)
+— that policy applies to that repository alongside this one. A repository
+without its own `SECURITY.md` inherits this file through the organization's
+community health defaults.
+
+Every public repository in the organization already has GitHub's private
+vulnerability reporting, Dependabot alerts and security updates, and secret
+scanning with push protection enabled ([ORG_SETTINGS.md](ORG_SETTINGS.md)).
 
 ## Reporting a vulnerability
 
 **Do not** open a public issue, pull request, discussion or comment for a
 security vulnerability.
 
-Report it privately to <security@ribose.com>, with:
+Report it privately to <security@ribose.com>, or — on any public repository
+with GitHub private vulnerability reporting enabled — through the
+repository's **Security → Report a vulnerability** form. Include:
 
 - the repository, package and version (or commit SHA) affected;
 - a description of the vulnerability and its potential impact;
@@ -75,6 +83,18 @@ The organization's public repositories and the surfaces they present:
   declared budgets are enforced as specified is the documented design
   (Core II, *Limits*). A budget that is declared but not enforced is in scope.
 - Spam, social engineering and reports already fixed in the latest release.
+
+## Repository policies and pointers
+
+| Repository | Own `SECURITY.md` | Note |
+|---|---|---|
+| [`selagraph/selagraph-rs`](https://github.com/selagraph/selagraph-rs) | yes | engine security model; applies alongside this policy |
+| every other repository | inherited | this file applies through the organization defaults |
+
+A repository that adds its own `SECURITY.md` must point to this policy or
+state its own; it must not weaken the private reporting channel. The
+per-repository follow-ups are tracked in
+[REPO_STANDARDS.md](REPO_STANDARDS.md).
 
 ## Advisory process
 

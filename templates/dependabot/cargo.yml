@@ -1,0 +1,19 @@
+# Dependabot template: Cargo (Cargo.toml / Cargo.lock).
+# Copy to .github/dependabot.yml in a Cargo repository; see
+# templates/dependabot/README.md. Add the github-actions entry from
+# github-actions.yml (or the combined dependabot.yml) alongside it.
+version: 2
+updates:
+  - package-ecosystem: "cargo"
+    directory: "/"
+    schedule:
+      interval: "weekly"
+      day: "monday"
+    open-pull-requests-limit: 5
+    commit-message:
+      prefix: "chore"
+      include: "scope"
+    groups:
+      cargo-minor-patch:
+        patterns: ["*"]
+        update-types: ["minor", "patch"]
