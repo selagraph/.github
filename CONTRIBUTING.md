@@ -1,6 +1,22 @@
-# Contributing to Ribose projects
+# Contributing to Selagraph
 
-Thank you for contributing to a Ribose project.
+Thank you for contributing to a Selagraph project.
+
+By participating you agree to follow the
+[Code of Conduct](CODE_OF_CONDUCT.md).
+
+## Where to report
+
+- A **bug**: open an issue on the repository concerned with the **Bug
+  report** template.
+- A **feature request**: open an issue with the **Feature request** template.
+- A **specification change**: open a Specification change (RFC) issue on
+  [selagraph/docs](https://github.com/selagraph/docs); the process is in
+  [GOVERNANCE.md](GOVERNANCE.md).
+- A **security vulnerability**: do not open a public issue; follow
+  [SECURITY.md](SECURITY.md).
+- A **conduct problem**: follow [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md).
+- Help with anything else: see [SUPPORT.md](SUPPORT.md).
 
 ## Ribose Contributor License Agreement
 
@@ -27,8 +43,66 @@ Where branch protection requires `cla/ribose`, an unsigned pull request
 cannot merge. The check re-evaluates on the next push; a maintainer can
 re-run it if it lags.
 
+## Contributing a change
+
+1. **Branch.** Fork the repository (or, with write access, create a branch);
+   never commit to `main`. One focused change per pull request.
+2. **Discuss first.** For a behaviour change, the specification moves first:
+   an accepted specification change in
+   [selagraph/docs](https://github.com/selagraph/docs)
+   ([GOVERNANCE.md](GOVERNANCE.md)), and where the change is testable a
+   conformance case in [selagraph/testsuite](https://github.com/selagraph/testsuite).
+   A runtime does not re-implement a rule of the language: the engine is
+   implemented once in `selagraph-rs` and every runtime binds it.
+3. **Tests and gates.** Add tests for the change and make the repository's CI
+   gates pass (`ci.yml`). The repository's own `CONTRIBUTING.md` or `README`
+   lists its setup and gates — for example
+   [selagraph-rs CONTRIBUTING.md](https://github.com/selagraph/selagraph-rs/blob/main/CONTRIBUTING.md).
+   The pull request template carries the checklist.
+4. **Pull request.** Open the pull request and fill in the template; link
+   the issue or specification clause it addresses. A pull request merges
+   after maintainer approval and with its required checks green (`cla/ribose`
+   where branch protection requires it). In repositories with the
+   `auto-merge` workflow, a pull request labelled `auto-merge` merges itself
+   once approved and green.
+5. **Do not release.** The version number and releases are the owner's
+   decision and go through the release workflows ([GOVERNANCE.md](GOVERNANCE.md));
+   do not push tags, publish packages or edit version files by hand.
+
+## Commit messages
+
+Use [Conventional Commits](https://www.conventionalcommits.org/):
+
+```
+<type>(<scope>): <subject>
+```
+
+`feat`, `fix`, `docs`, `refactor`, `test`, `chore`, `perf`, `ci`. A breaking
+change is `feat!:` or `fix!:`.
+
+**No AI attribution.** Commit messages, pull requests, issues, code and
+documentation carry no AI or tool attribution: no `Co-authored-by:` trailer
+for an AI or automation tool, no "Generated with ..." or "AI-assisted" footer,
+and no attribution emoji. A commit's author is a real person — or, for
+automation, the repository's real automation identity, never a made-up name
+or email address. Automation commits stay off feature-branch pull request
+history.
+
+## Licensing
+
+Contributions are accepted under the license of the repository they target.
+The code repositories are MIT licensed (SPDX: `MIT`), Copyright (c) 2026
+Ribose Inc.; the `LICENSE` file of each repository is authoritative (some name
+the Selagraph maintainers). By contributing you confirm that you have the
+right to submit the work, that it is covered by the Ribose CLA, and that you
+agree it is provided under the repository's license. Do not change a
+repository's license or copyright notice without the owner's approval.
+
 ## Development conventions
 
 The estate's development guidelines live in
 <https://github.com/riboseinc/oss-guides>. A repository that carries its
 own contributor guide or README takes precedence for that repository.
+
+The organization's repository standards and the per-repository follow-up
+tracker are in [REPO_STANDARDS.md](REPO_STANDARDS.md).

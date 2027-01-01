@@ -1,0 +1,80 @@
+name: Specification change (RFC)
+description: Propose a change to the Selagraph specification series at selagraph/docs.
+title: "spec: "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Use this template for a change to the specification in [selagraph/docs](https://github.com/selagraph/docs): Core 0, Core I, Core II, Extensions 1–11, the references R1–R8 and the guides G1–G5.
+
+        The process is described in [GOVERNANCE.md](https://github.com/selagraph/.github/blob/main/GOVERNANCE.md): the request is discussed and accepted here, then made by pull request to `selagraph/docs`, with a conformance case in [selagraph/testsuite](https://github.com/selagraph/testsuite) where the change is testable.
+
+        **Do not report security vulnerabilities here** — follow the [security policy](https://github.com/selagraph/.github/blob/main/SECURITY.md).
+  - type: dropdown
+    id: kind
+    attributes:
+      label: Kind of change
+      description: What kind of specification change is this?
+      options:
+        - Clarification or editorial fix
+        - New construct or capability
+        - Changed semantics of an existing construct
+        - Deprecation or removal
+        - Breaking change (edition-affecting)
+        - Other
+    validations:
+      required: true
+  - type: input
+    id: documents
+    attributes:
+      label: Affected documents and clauses
+      description: The documents and sections the change touches, for example "Core I §…, Extension 7, R3".
+      placeholder: "e.g. Core I — typed blocks; Extension 7 — security"
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem and motivation
+      description: What is wrong or missing in the current specification, and why does it matter? Quote the current text where you can.
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed change
+      description: The proposed wording, construct or sample document, with the before and after where possible.
+    validations:
+      required: true
+  - type: textarea
+    id: compatibility
+    attributes:
+      label: Compatibility and edition impact
+      description: Does this change any valid syntax-v2 document, tool, sample or conformance case? Does it require a new edition or a migration path?
+    validations:
+      required: true
+  - type: textarea
+    id: conformance
+    attributes:
+      label: Conformance cases
+      description: What should the conformance suite (R8, selagraph/testsuite) test for this change?
+    validations:
+      required: false
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives considered
+      description: Other solutions you considered, and why you prefer this one.
+    validations:
+      required: false
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Checklist
+      options:
+        - label: I have searched the existing issues and the current specification for this change.
+          required: true
+        - label: I understand an accepted change is made by pull request to selagraph/docs, with a conformance case where testable.
+          required: true
+        - label: This is not a security vulnerability; security reports follow SECURITY.md.
+          required: true

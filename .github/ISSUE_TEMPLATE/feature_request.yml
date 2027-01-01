@@ -1,0 +1,77 @@
+name: Feature request
+description: Propose a new capability or an improvement to a Selagraph repository.
+title: "feat: "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for proposing an improvement. Please search the existing issues first.
+
+        A change to the **specification** itself is a **Specification change (RFC)** — open it in `selagraph/docs` with that template instead. A **security vulnerability** is reported privately as described in the [security policy](https://github.com/selagraph/.github/blob/main/SECURITY.md).
+  - type: dropdown
+    id: repository
+    attributes:
+      label: Repository
+      description: Which repository would the change be made in?
+      options:
+        - selagraph/selagraph-rs (engine, C ABI, CLI, wasm, language server)
+        - selagraph/selagraph-py (Python runtime)
+        - selagraph/selagraph-ruby (Ruby runtime)
+        - selagraph/selagraph-ts (TypeScript runtime)
+        - selagraph/selagraph-models (standard models)
+        - selagraph/testsuite (conformance suite)
+        - selagraph/tree-sitter-selagraph (tree-sitter grammar)
+        - selagraph/vscode-selagraph (VS Code extension)
+        - selagraph/docs (specifications, samples)
+        - selagraph/selagraph.github.io (website)
+        - selagraph/selagraph (design statement, reference corpus)
+        - selagraph/.github (organization health files)
+        - Not sure
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem and motivation
+      description: What need or difficulty does this address? Who is affected?
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed behaviour
+      description: What should happen? A sample document, command or API sketch helps.
+    validations:
+      required: true
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives considered
+      description: Other approaches you considered, and why you prefer this one.
+    validations:
+      required: false
+  - type: input
+    id: specification
+    attributes:
+      label: Specification or clause
+      description: If this touches a specification construct, the document and clause (Core 0, Core I, Core II, an Extension, or a reference R1–R8).
+    validations:
+      required: false
+  - type: textarea
+    id: extra
+    attributes:
+      label: Additional context
+      description: Links, related issues or pull requests, and anything else useful.
+    validations:
+      required: false
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Checklist
+      options:
+        - label: I have searched the existing issues and this is not a duplicate.
+          required: true
+        - label: This is not a security vulnerability; security reports follow SECURITY.md.
+          required: true
+        - label: A change of behaviour is a specification change first (opened in selagraph/docs).
+          required: false
