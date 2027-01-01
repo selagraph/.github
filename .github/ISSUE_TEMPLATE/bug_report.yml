@@ -1,0 +1,91 @@
+name: Bug report
+description: Report a defect in a Selagraph repository — engine, runtime, tool, model, suite, specification or site.
+title: "bug: "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reporting a problem. Please search the existing issues first.
+
+        **Do not report security vulnerabilities here** — follow the [security policy](https://github.com/selagraph/.github/blob/main/SECURITY.md) and report them privately to security@ribose.com.
+
+        For a change to the specification itself, use the **Specification change (RFC)** template in `selagraph/docs`.
+  - type: dropdown
+    id: repository
+    attributes:
+      label: Repository
+      description: Which repository is affected?
+      options:
+        - selagraph/selagraph-rs (engine, C ABI, CLI, wasm, language server)
+        - selagraph/selagraph-py (Python runtime)
+        - selagraph/selagraph-ruby (Ruby runtime)
+        - selagraph/selagraph-ts (TypeScript runtime)
+        - selagraph/selagraph-models (standard models)
+        - selagraph/testsuite (conformance suite)
+        - selagraph/tree-sitter-selagraph (tree-sitter grammar)
+        - selagraph/vscode-selagraph (VS Code extension)
+        - selagraph/docs (specifications, samples)
+        - selagraph/selagraph.github.io (website)
+        - selagraph/selagraph (design statement, reference corpus)
+        - selagraph/.github (organization health files)
+        - Not sure
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Version or commit
+      description: The package version (`selagraph --version`, the runtime package version) and/or the commit SHA.
+      placeholder: "e.g. selagraph 0.0.x, commit abc1234"
+    validations:
+      required: true
+  - type: input
+    id: environment
+    attributes:
+      label: Environment
+      description: Operating system, runtime and version (for example Rust 1.86, Python 3.12, Ruby 3.4, Node 20, VS Code 1.95).
+    validations:
+      required: true
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened
+      description: The actual behaviour, including any diagnostic code (for example SG-IO-004) and the full output.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: The smallest sequence of steps that triggers the problem, and a minimal `.sel` document or input where possible.
+      placeholder: |
+        1. Create `repro.sel` with ...
+        2. Run `selagraph check repro.sel`
+        3. See ...
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected behaviour
+      description: What should have happened, and the specification clause if you know it (Core 0, Core I, Core II, an Extension, or a reference R1–R8).
+    validations:
+      required: true
+  - type: textarea
+    id: extra
+    attributes:
+      label: Additional context
+      description: Logs, screenshots, related issues or pull requests, and anything else useful.
+    validations:
+      required: false
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Checklist
+      options:
+        - label: I have searched the existing issues and this is not a duplicate.
+          required: true
+        - label: This is not a security vulnerability; security reports follow SECURITY.md.
+          required: true
+        - label: I can reproduce this on the latest release or on `main`.
+          required: false

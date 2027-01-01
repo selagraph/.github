@@ -1,0 +1,11 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Documentation and specifications
+    url: https://www.selagraph.org/docs/
+    about: The Core and Extension specification series (edition 5, syntax v2) and the guides.
+  - name: Security vulnerability
+    url: https://github.com/selagraph/.github/blob/main/SECURITY.md
+    about: Report a vulnerability privately to security@ribose.com; never open a public issue.
+  - name: Contributing guide
+    url: https://github.com/selagraph/.github/blob/main/CONTRIBUTING.md
+    about: The contribution flow, the Ribose CLA and the commit conventions.
