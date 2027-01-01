@@ -1,0 +1,49 @@
+# SPDX-License-Identifier: MIT
+name: governance
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+  schedule:
+    - cron: "0 6 * * 1"
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    name: Governance checks
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.x"
+      - name: Install validation dependencies
+        run: pip install PyYAML
+      - name: Check LICENSE, LICENSE-MIT, NOTICE, SPDX headers and the matrix
+        run: python3 scripts/check_org_licenses.py --self
+      - name: Validate the Renovate, Dependabot and workflow templates
+        run: python3 scripts/validate_templates.py
+
+  org-audit:
+    name: Org governance audit
+    if: github.event_name == 'schedule' || github.event_name == 'workflow_dispatch'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.x"
+      - name: Audit the organization repositories (advisory)
+        env:
+          GH_TOKEN: ${{ secrets.SELAGRAPH_AUDIT_TOKEN }}
+        run: |
+          if [ -z "$GH_TOKEN" ]; then
+            echo "SELAGRAPH_AUDIT_TOKEN is not set; skipping the organization audit."
+            exit 0
+          fi
+          python3 scripts/check_org_licenses.py --github --strict --advisory
+          python3 scripts/org_settings.py --check --advisory

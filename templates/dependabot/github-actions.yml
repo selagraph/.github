@@ -1,0 +1,17 @@
+# Dependabot template: github-actions (.github/workflows/*.yml).
+# Copy to .github/dependabot.yml in any repository with workflows; see
+# templates/dependabot/README.md.
+version: 2
+updates:
+  - package-ecosystem: "github-actions"
+    directory: "/"
+    schedule:
+      interval: "weekly"
+      day: "monday"
+    open-pull-requests-limit: 5
+    commit-message:
+      prefix: "chore"
+      include: "scope"
+    groups:
+      actions:
+        patterns: ["*"]

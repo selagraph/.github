@@ -1,0 +1,23 @@
+# SPDX-License-Identifier: MIT
+# Template: copy to .github/workflows/license.yml in a Selagraph repository.
+# It calls the reusable license check in selagraph/.github
+# (.github/workflows/license-check.yml) with the repository's expected license
+# and package manifests from scripts/org_matrix.json.
+name: license
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  license:
+    uses: selagraph/.github/.github/workflows/license-check.yml@main
+    with:
+      # One of: MIT | CC-BY-4.0 | CC-BY-4.0+MIT
+      license: MIT
+      # Space-separated manifests that must declare license = MIT.
+      manifests: "Cargo.toml"

@@ -1,0 +1,19 @@
+# Dependabot template: npm (package.json / package-lock.json).
+# Copy to .github/dependabot.yml in an npm repository; see
+# templates/dependabot/README.md. Add the github-actions entry from
+# github-actions.yml (or the combined dependabot.yml) alongside it.
+version: 2
+updates:
+  - package-ecosystem: "npm"
+    directory: "/"
+    schedule:
+      interval: "weekly"
+      day: "monday"
+    open-pull-requests-limit: 5
+    commit-message:
+      prefix: "chore"
+      include: "scope"
+    groups:
+      npm-minor-patch:
+        patterns: ["*"]
+        update-types: ["minor", "patch"]

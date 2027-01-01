@@ -1,0 +1,37 @@
+# SPDX-License-Identifier: MIT
+name: license
+
+on:
+  workflow_call:
+    inputs:
+      license:
+        description: "Expected license: MIT, CC-BY-4.0 or CC-BY-4.0+MIT"
+        required: true
+        type: string
+      manifests:
+        description: "Space-separated manifests that must declare license = MIT"
+        required: false
+        type: string
+        default: ""
+
+permissions:
+  contents: read
+
+jobs:
+  license:
+    name: License check
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/checkout@v4
+        with:
+          repository: selagraph/.github
+          path: .selagraph-gov
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.x"
+      - name: Check LICENSE, NOTICE and license metadata
+        run: >-
+          python3 .selagraph-gov/scripts/check_repo_license.py
+          --repo-dir . --license "${{ inputs.license }}"
+          --manifests "${{ inputs.manifests }}"

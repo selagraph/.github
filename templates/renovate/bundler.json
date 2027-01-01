@@ -1,0 +1,5 @@
+{
+  "$schema": "https://docs.renovatebot.com/renovate-schema.json",
+  "extends": ["github>riboseinc/renovate-config"],
+  "enabledManagers": ["bundler", "github-actions"]
+}

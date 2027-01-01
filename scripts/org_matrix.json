@@ -1,0 +1,148 @@
+{
+  "schema": 1,
+  "org": "selagraph",
+  "updated": "2027-01-01",
+  "reference": "https://github.com/selagraph/docs/blob/main/NOTICE",
+  "repos": [
+    {
+      "name": "selagraph-rs",
+      "license": "MIT",
+      "github_license": "MIT",
+      "license_files": ["LICENSE"],
+      "manifests": ["Cargo.toml"],
+      "ecosystems": ["cargo", "github-actions"],
+      "automation": ["renovate.json", ".github/dependabot.yml"],
+      "required_checks": [
+        "cla/ribose",
+        "Spell Check",
+        "Pre-flight Checks",
+        "Security Audit",
+        "Format and Lint",
+        "Check Unused Dependencies",
+        "Publish Check",
+        "Conformance Suite Gate",
+        "C ABI Smoke"
+      ]
+    },
+    {
+      "name": "selagraph-py",
+      "license": "MIT",
+      "github_license": "MIT",
+      "license_files": ["LICENSE"],
+      "manifests": ["pyproject.toml"],
+      "ecosystems": ["pip", "github-actions"],
+      "automation": ["renovate.json", ".github/dependabot.yml"],
+      "required_checks": ["cla/ribose", "test"]
+    },
+    {
+      "name": "selagraph-ruby",
+      "license": "MIT",
+      "github_license": "MIT",
+      "license_files": ["LICENSE"],
+      "manifests": ["selagraph.gemspec", "ext/selagraph_native/Cargo.toml"],
+      "ecosystems": ["bundler", "cargo", "github-actions"],
+      "automation": ["renovate.json", ".github/dependabot.yml"],
+      "required_checks": ["cla/ribose", "test"]
+    },
+    {
+      "name": "selagraph-ts",
+      "license": "MIT",
+      "github_license": "MIT",
+      "license_files": ["LICENSE"],
+      "manifests": ["package.json"],
+      "ecosystems": ["npm", "github-actions"],
+      "automation": ["renovate.json", ".github/dependabot.yml"],
+      "required_checks": ["cla/ribose", "test"]
+    },
+    {
+      "name": "selagraph-models",
+      "license": "MIT",
+      "github_license": "MIT",
+      "license_files": ["LICENSE"],
+      "manifests": [],
+      "ecosystems": ["pip", "github-actions"],
+      "automation": ["renovate.json", ".github/dependabot.yml"],
+      "required_checks": ["cla/ribose", "Spell Check", "Validate the registry"]
+    },
+    {
+      "name": "testsuite",
+      "license": "CC-BY-4.0",
+      "github_license": "CC-BY-4.0",
+      "license_files": ["LICENSE", "NOTICE"],
+      "manifests": [],
+      "ecosystems": ["pip", "github-actions"],
+      "automation": ["renovate.json", ".github/dependabot.yml"],
+      "required_checks": [
+        "cla/ribose",
+        "Spell Check",
+        "Validate the suite",
+        "Clause crosswalk against the docs sources"
+      ]
+    },
+    {
+      "name": "tree-sitter-selagraph",
+      "license": "MIT",
+      "github_license": "MIT",
+      "license_files": ["LICENSE"],
+      "manifests": ["package.json", "Cargo.toml"],
+      "ecosystems": ["npm", "cargo", "github-actions"],
+      "automation": ["renovate.json", ".github/dependabot.yml"],
+      "required_checks": ["cla/ribose", "test", "rust"]
+    },
+    {
+      "name": "vscode-selagraph",
+      "license": "MIT",
+      "github_license": "MIT",
+      "license_files": ["LICENSE"],
+      "manifests": ["package.json"],
+      "ecosystems": ["npm", "github-actions"],
+      "automation": ["renovate.json", ".github/dependabot.yml"],
+      "required_checks": ["cla/ribose", "test", "Smoke test against the published engine release"]
+    },
+    {
+      "name": "docs",
+      "license": "CC-BY-4.0+MIT",
+      "github_license": "CC-BY-4.0",
+      "license_files": ["LICENSE", "LICENSE-MIT", "NOTICE"],
+      "manifests": [],
+      "ecosystems": ["bundler", "pip", "github-actions"],
+      "automation": ["renovate.json", ".github/dependabot.yml"],
+      "required_checks": [
+        "cla/ribose",
+        "build",
+        "Specification artifacts and guides",
+        "Sample corpus commands"
+      ]
+    },
+    {
+      "name": "selagraph.github.io",
+      "license": "CC-BY-4.0+MIT",
+      "github_license": "CC-BY-4.0",
+      "license_files": ["LICENSE", "LICENSE-MIT", "NOTICE"],
+      "manifests": ["package.json"],
+      "ecosystems": ["npm", "github-actions"],
+      "automation": ["renovate.json", ".github/dependabot.yml"],
+      "required_checks": ["cla/ribose", "build"]
+    },
+    {
+      "name": "selagraph",
+      "license": "CC-BY-4.0+MIT",
+      "github_license": "CC-BY-4.0",
+      "license_files": ["LICENSE", "LICENSE-MIT", "NOTICE"],
+      "manifests": [],
+      "ecosystems": [],
+      "automation": [],
+      "required_checks": ["cla/ribose"]
+    },
+    {
+      "name": ".github",
+      "license": "CC-BY-4.0+MIT",
+      "github_license": "CC-BY-4.0",
+      "license_files": ["LICENSE", "LICENSE-MIT", "NOTICE"],
+      "manifests": [],
+      "ecosystems": ["github-actions"],
+      "automation": [".github/dependabot.yml"],
+      "required_checks": ["cla/ribose", "Governance checks"]
+    }
+  ]
+}

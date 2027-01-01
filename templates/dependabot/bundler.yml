@@ -1,0 +1,19 @@
+# Dependabot template: bundler (Gemfile / Gemfile.lock, gemspec).
+# Copy to .github/dependabot.yml in a Ruby repository; see
+# templates/dependabot/README.md. Add the github-actions entry from
+# github-actions.yml (or the combined dependabot.yml) alongside it.
+version: 2
+updates:
+  - package-ecosystem: "bundler"
+    directory: "/"
+    schedule:
+      interval: "weekly"
+      day: "monday"
+    open-pull-requests-limit: 5
+    commit-message:
+      prefix: "chore"
+      include: "scope"
+    groups:
+      bundler-minor-patch:
+        patterns: ["*"]
+        update-types: ["minor", "patch"]

@@ -1,0 +1,77 @@
+Selagraph organization health files — license and attribution notice
+=====================================================================
+
+Copyright (c) 2026-2027 Selagraph maintainers.
+
+This repository, `selagraph/.github`, is licensed under two licenses, by
+content type:
+
+  * Community health and governance documents — Creative Commons Attribution
+    4.0 International (CC BY 4.0), SPDX-License-Identifier: CC-BY-4.0. See
+    LICENSE. This covers CODE_OF_CONDUCT.md, CONTRIBUTING.md, GOVERNANCE.md,
+    SECURITY.md, SUPPORT.md, REPO_STANDARDS.md, ORG_SETTINGS.md,
+    profile/README.md, `.github/ISSUE_TEMPLATE/`, `.github/PULL_REQUEST_TEMPLATE.md`
+    and the license NOTICE templates under `templates/license/`.
+  * Code — MIT License, SPDX-License-Identifier: MIT. See LICENSE-MIT. This
+    covers `scripts/`, workflow code under `.github/workflows/`, and the
+    Renovate, Dependabot and CI workflow templates under `templates/`.
+
+The SPDX metadata of the files is recorded as follows:
+
+  * every script under `scripts/` and every workflow under
+    `.github/workflows/` begins with `# SPDX-License-Identifier: MIT`;
+  * the community health and governance documents are content licensed
+    CC-BY-4.0 as recorded in this NOTICE;
+  * the JSON and YAML configuration templates under `templates/` carry no
+    comment header: the Renovate, Dependabot and CI templates are code (MIT)
+    and the license NOTICE templates are content (CC-BY-4.0), as recorded
+    here.
+
+Attribution
+-----------
+
+When reusing the community health or governance documents, attribute the work
+to the Selagraph maintainers and link to
+https://github.com/selagraph/.github. The CC BY 4.0 license requires
+attribution, a link to the license and an indication of changes.
+
+CODE_OF_CONDUCT.md is adapted from the Contributor Covenant, version 2.1
+(https://www.contributor-covenant.org/version/2/1/code_of_conduct.html),
+licensed under CC BY 4.0.
+
+The license matrix
+------------------
+
+The Selagraph repositories and their licenses (SPDX). The NOTICE of
+`selagraph/docs` carries the same matrix; this repository's license gate
+(`scripts/check_org_licenses.py`) checks these rows:
+
+  | Repository                      | License (SPDX)                  | Content |
+  |---------------------------------|---------------------------------|---------|
+  | selagraph/selagraph             | CC-BY-4.0 (content), MIT (code) | design statement and reference corpus |
+  | selagraph/docs                  | CC-BY-4.0 (content), MIT (code) | specifications, samples, artifacts |
+  | selagraph/selagraph.github.io   | CC-BY-4.0 (content), MIT (code) | website |
+  | selagraph/testsuite             | CC-BY-4.0                       | the conformance suite |
+  | selagraph/selagraph-rs          | MIT                             | reference engine, C ABI and CLI |
+  | selagraph/selagraph-py          | MIT                             | Python runtime |
+  | selagraph/selagraph-ruby        | MIT                             | Ruby runtime |
+  | selagraph/selagraph-ts          | MIT                             | TypeScript runtime |
+  | selagraph/selagraph-models      | MIT                             | standard model library |
+  | selagraph/tree-sitter-selagraph | MIT                             | tree-sitter grammar |
+  | selagraph/vscode-selagraph      | MIT                             | VS Code extension |
+  | selagraph/.github               | CC-BY-4.0 (content), MIT (code) | organization health files, templates and audit scripts |
+
+The `LICENSE` file of each repository is authoritative for that repository.
+`selagraph/selagraph`, `selagraph/selagraph.github.io` and
+`selagraph/testsuite` add their license files in those repositories; the
+prepared files and the exact steps are in `templates/license/` and in
+`REPO_STANDARDS.md`.
+
+Provenance
+----------
+
+The organization health files entered this repository with the org-wide
+governance change (selagraph/.github#2) and are maintained by pull request
+approved by the organization owner. The license files of this repository
+were added with the per-repository governance follow-up
+(selagraph/.github#3).
